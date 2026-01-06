@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Cadastro</title>
+    <link rel="stylesheet" href="modelo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="menu">
+    <img src="Logo.jpg" alt="Hospital Maria Lucinda">
+    <ul>
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="administrativo.html">Administrativo</a></li>
+        <li>
+            <details>
+              <summary>Serviço ao usuário</summary>
+              <ul id="submenu">
+                <li><a href="permuta.html">Permuta</a></li>
+                <li><a href="informe.html">Informe</a></li>
+                <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+              </ul>
+            </details>
+        </li>
+        <li><a href="assistenteSocial.html">Assistente Social</a></li>
+        <li>
+            <details>
+              <summary>Enfermagem</summary>
+              <ul id="submenu">
+                <li><a href="censo.html">Censo</a></li>
+                <li><a href="remocaoEnf.html">Remoção de Pacientes</a></li>
+                <li><a href="carnaval.html">Carnaval</a></li>
+                <li><a href="obitos.html">Óbitos</a></li>
+                <li><a href="pacientesEmLista.html">Paciente em lista</a></li>
+              </ul>
+            </details>
+        </li>
+        <li>
+            <details>
+              <summary>Faturamento</summary>
+              <ul id="submenu">
+                <li><a href="censo.html">Censo</a></li>
+                <li><a href="remocao.html">Remoção de Pacientes</a></li>
+                <li><a href="bid.html">Boletim Diário</a></li>
+              </ul>
+            </details>
+        </li>
+        <li>
+            <details>
+              <summary>Recursos Humanos</summary>
+              <ul id="submenu">
+                <li><a href="permuta.html">Permuta</a></li>
+                <li><a href="informe.html">Informe</a></li>
+              </ul>
+            </details>
+        </li>
+        <li><a href="fisioterapia.html">Fisioterapia</a></li>
+        <li><a href="relatorios.html">Relatórios</a></li>
+        <li>
+            <details>
+              <summary>Tec. da Informação</summary>
+              <ul id="submenu">
+                <li><a href="GDE.html">GDE</a></li>
+                <li><a href="gestaoDeUsuarios.html">Gestão de Usuários</a></li>
+                <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+              </ul>
+            </details>
+        </li>
+        <li><a href="relatorios.html">Rouparia</a></li>
+        <li><a href="relatorios.html">Soserve</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <form class="form-container">
+
+        <!-- IFS -->
+        <fieldset>
+            <legend>Informe de Frequência ao Serviço - IFS</legend>
+
+            <div class="form-grid">
+                <div class="form-group nome-paciente">
+                    <label for="nome-colaborador">Nome do(a) Colaborador(a)</label>
+                    <input type="text" id="nome-colaborador" name="nome-colaborador">
+                </div>
+
+                <div class="form-group">
+                    <label for="matricula">Matrícula</label>
+                    <input type="text" id="matricula" name="matricula">
+                </div>
+
+                <div class="form-group">
+                    <label for="setor">Setor</label>
+                    <input type="text" id="setor" name="setor">
+                </div>
+
+                <div class="form-group">
+                    <label for="data">Data</label>
+                    <input type="date" id="data" name="data">
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Ocorrências -->
+        <fieldset class="ocorrencias">
+            <legend>Ocorrências</legend>
+
+            <label><input type="radio" name="ocorrencia" value="atraso"> Atraso</label>
+            <label><input type="radio" name="ocorrencia" value="doacao"> Doação de sangue</label>
+            <label><input type="radio" name="ocorrencia" value="nascimento"> Nascimento de filho</label>
+            <label><input type="radio" name="ocorrencia" value="permuta"> Registro na permuta</label>
+            <label><input type="radio" name="ocorrencia" value="juizo"> Comparecimento à juízo</label>
+            <label><input type="radio" name="ocorrencia" value="enem"> Vestibular/ENEM</label>
+            <label><input type="radio" name="ocorrencia" value="acompanhar"> Acompanhamento de parente</label>
+            <label><input type="radio" name="ocorrencia" value="folga_banco"> Folga (Compensada Banco Horas)</label>
+            <label><input type="radio" name="ocorrencia" value="folga_tre"> Folga TRE</label>
+            <label><input type="radio" name="ocorrencia" value="suspensao"> Suspensão</label>
+            <label><input type="radio" name="ocorrencia" value="trabalho_externo"> Trabalho Externo</label>
+            <label><input type="radio" name="ocorrencia" value="outros"> Outros</label>
+            <label><input type="radio" name="ocorrencia" value="abono_chefia"> Abono chefia</label>
+            <label><input type="radio" name="ocorrencia" value="esquecimento_ponto"> Esquecimento de Registro de Ponto</label>
+            <label><input type="radio" name="ocorrencia" value="falecimento"> Falecimento de parente</label>
+            <label><input type="radio" name="ocorrencia" value="saida_antecipada"> Saída Antecipada</label>
+            <label><input type="radio" name="ocorrencia" value="treinamento"> Treinamento</label>
+            <label><input type="radio" name="ocorrencia" value="licenca_casamento"> Licença Casamento</label>
+        </fieldset>
+
+        <!-- Autorização -->
+        <fieldset>
+            <legend>Autorização da Chefia</legend>
+
+            <label><input type="radio" name="autorizacao" value="abonar"> Abonar</label>
+            <label><input type="radio" name="autorizacao" value="descontar_banco"> Descontar de Banco de Horas</label>
+            <label><input type="radio" name="autorizacao" value="descontar_folha"> Descontar em folha</label>
+            <label><input type="radio" name="autorizacao" value="justificar"> Apenas Justificar</label>
+        </fieldset>
+
+        <!-- Relato -->
+        <fieldset class="relato">
+            <legend>Relato da ocorrência</legend>
+
+            <textarea
+                name="relato"
+                id="relato"
+                maxlength="500"
+                placeholder="Descreva a ocorrência (máx. 500 caracteres)"></textarea>
+
+            <small class="contador">0 / 500</small>
+        </fieldset>
+
+        <button class="btn" type="submit">Salvar</button>
+    </form>
+  </div>
+
+  <div class="logout">
+    <ul>
+        <li>
+            <details>
+                <summary><i class="fa-solid fa-right-to-bracket"></i></summary>
+                <ul>
+                    <li><a class="config" href="alterar_senha.html">Alterar senha</a></li>
+                    <li><a class="config" href="login.html">Sair</a></li>
+                </ul>
+            </details>
+        </li>
+    </ul>
+  </div>
+</body>
+</html>

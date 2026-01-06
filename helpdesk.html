@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta Cadastro</title>
+  <link rel="stylesheet" href="modelo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- MENU -->
+<div class="menu">
+  <img src="Logo.jpg" alt="Hospital Maria Lucinda">
+  <ul>
+    <li><a href="index.html">Página Inicial</a></li>
+    <li><a href="administrativo.html">Administrativo</a></li>
+    <li>
+      <details>
+        <summary>Serviço ao usuário</summary>
+        <ul class="submenu">
+          <li><a href="permuta.html">Permuta</a></li>
+          <li><a href="informe.html">Informe</a></li>
+          <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+        </ul>
+      </details>
+    </li>
+    <li><a href="assistenteSocial.html">Assistente Social</a></li>
+    <li>
+      <details>
+        <summary>Enfermagem</summary>
+        <ul class="submenu">
+          <li><a href="censo.html">Censo</a></li>
+          <li><a href="remocaoEnf.html">Remoção de Pacientes</a></li>
+          <li><a href="carnaval.html">Carnaval</a></li>
+          <li><a href="obitos.html">Óbitos</a></li>
+          <li><a href="pacientesEmLista.html">Paciente em lista</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Faturamento</summary>
+        <ul class="submenu">
+          <li><a href="censo.html">Censo</a></li>
+          <li><a href="remocao.html">Remoção de Pacientes</a></li>
+          <li><a href="bid.html">Boletim Diário</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Recursos Humanos</summary>
+        <ul class="submenu">
+          <li><a href="permuta.html">Permuta</a></li>
+          <li><a href="informe.html">Informe</a></li>
+        </ul>
+      </details>
+    </li>
+    <li><a href="fisioterapia.html">Fisioterapia</a></li>
+    <li><a href="relatorios.html">Relatórios</a></li>
+    <li>
+      <details>
+        <summary>Tec. da Informação</summary>
+        <ul class="submenu">
+          <li><a href="GDE.html">GDE</a></li>
+          <li><a href="gestaoDeUsuarios.html">Gestão de Usuários</a></li>
+          <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+        </ul>
+      </details>
+    </li>
+    <li><a href="relatorios.html">Rouparia</a></li>
+    <li><a href="relatorios.html">Soserve</a></li>
+  </ul>
+</div>
+
+<!-- CONTAINER -->
+<div class="container">
+
+  <!-- Botões de Navegação -->
+  <div class="btn-group">
+    <a class="btn" href="helpdesk _Requisicao.html">Nova Requisição</a>
+    <a class="btn" href="helpdesk _historico.html">Histórico</a>
+    <a class="btn" href="helpdesk _painel.html">Painel</a>
+  </div>
+
+  <!-- FORMULÁRIO -->
+  <form class="form-container" action="/enviar-requisicao" method="post">
+    
+    <!-- Chamados -->
+    <fieldset>
+      <legend>Chamados</legend>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Protocolo</label>
+          <input type="number" name="protocolo">
+        </div>
+        <div class="form-group">
+          <label>Solicitante</label>
+          <input type="text" name="solicitante">
+        </div>
+        <div class="form-group">
+          <label>Abertura do Chamado</label>
+          <input type="datetime-local" name="aberturaChamado">
+        </div>
+        <div class="form-group">
+          <label>Momento da Atribuição</label>
+          <input type="datetime-local" name="atribuicaoChamado">
+        </div>
+        <div class="form-group">
+          <label>Conclusão do Chamado</label>
+          <input type="datetime-local" name="conclusaoChamado">
+        </div>
+        <div class="form-group">
+          <label>Setor</label>
+          <select name="setor">
+            <option value="">Selecione</option>
+            <option>Administrativo</option>
+            <option>CPD</option>
+            <option>Enfermagem</option>
+            <option>Faturamento</option>
+            <option>Fisioterapia</option>
+            <option>Serviço Social</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Cargo/Função</label>
+          <select name="cargo">
+            <option value="">Selecione</option>
+            <option>Assistente Administrativo</option>
+            <option>Assistente Social</option>
+            <option>Coordenador(a)</option>
+            <option>Enfermeiro(a)</option>
+            <option>Fisioterapeuta</option>
+            <option>Técnico(a) de Enfermagem</option>
+            <option>Técnico(a) de Informática</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Detalhes da Solicitação -->
+    <fieldset>
+      <legend>Detalhes da Solicitação</legend>
+      <div class="form-group">
+        <label>Título</label>
+        <input type="text" name="titulo">
+      </div>
+      <div class="form-group">
+        <label for="mensagem">Solicitação</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva sua solicitação aqui..."></textarea>
+      </div>
+    </fieldset>
+
+    <!-- Status e Tipo da Demanda -->
+    <fieldset>
+      <legend>Status e Tipo</legend>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Status</label>
+          <select name="status">
+            <option value="pendente">Pendente</option>
+            <option value="atribuido">Atribuído</option>
+            <option value="emTratativa">Em tratativa</option>
+            <option value="concluido">Concluído</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Urgência</label>
+          <select name="urgencia">
+            <option value="">Selecione</option>
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Técnico Responsável</label>
+          <select name="tecnico">
+            <option value="">Selecione</option>
+            <option>Técnico 1</option>
+            <option>Técnico 2</option>
+            <option>Técnico 3</option>
+            <option>Técnico 4</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tipo da Demanda</label>
+          <select name="tipoDemanda">
+            <option value="">Selecione</option>
+            <option>Suporte ao usuário</option>
+            <option>Infraestrutura</option>
+            <option>Desenvolvimento</option>
+            <option>Segurança da informação</option>
+            <option>Telefonia / voz / Comunicação</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Requisição detalhada -->
+    <fieldset>
+      <legend>Requisição</legend>
+      <div class="form-group">
+        <label for="requisicao">Escolha uma Requisição</label>
+        <select id="requisicao" name="requisicao">
+          <option value="">Selecione</option>
+
+          <optgroup label="Computador">
+            <option value="naoLiga">Não Liga</option>
+            <option value="trocaMouse">Troca de mouse</option>
+            <option value="trocaTeclado">Troca de teclado</option>
+            <option value="trocaMonitor">Troca de monitor</option>
+            <option value="desligandoSozinho">Desligando sozinho</option>
+            <option value="semInternet">Sem internet</option>
+          </optgroup>
+
+          <optgroup label="Impressora">
+            <option value="trocaToner">Troca de toner</option>
+            <option value="trocaCilindro">Troca de cilindro</option>
+            <option value="manutencaoCorretiva">Manutenção corretiva</option>
+            <option value="configImpressora">Configuração de Impressora</option>
+          </optgroup>
+
+          <optgroup label="Software">
+            <option value="instalOffice">Instalação do Office</option>
+            <option value="criarAtalho">Criação de atalho</option>
+            <option value="configSistema">Configuração de sistema</option>
+          </optgroup>
+
+          <optgroup label="Acessos e usuários">
+            <option value="criarUsuario">Criação de usuário</option>
+            <option value="recuperarSenha">Recuperação de senha</option>
+            <option value="cnes">Cadastro CNES</option>
+            <option value="centralLeitos">Cadastro Central de leitos</option>
+          </optgroup>
+
+          <optgroup label="Painel">
+            <option value="semSom">Sem som</option>
+            <option value="desligado">Desligado</option>
+            <option value="travando">Travando</option>
+            <option value="semChamar">Sem chamar</option>
+          </optgroup>
+
+          <optgroup label="Orientações ao usuário">
+            <option value="sobreMV">Sobre o MV</option>
+            <option value="sobreControleSala">Sobre o controle de sala</option>
+          </optgroup>
+
+          <optgroup label="Suporte ao núcleo">
+            <option value="testeMV">Teste do MV</option>
+            <option value="testeControleSala">Teste do controle de sala</option>
+          </optgroup>
+
+          <optgroup label="Comunicação e mensageria">
+            <option value="recuperacaoEmail">Recuperação de e-mail</option>
+            <option value="telefoneSemFuncionar">Telefone sem funcionar</option>
+          </optgroup>
+
+        </select>
+      </div>
+    </fieldset>
+
+    <button type="submit" class="btn">Salvar</button>
+  </form>
+</div>
+
+<!-- LOGOUT -->
+<div class="logout">
+  <ul>
+    <li>
+      <details>
+        <summary><i class="fa-solid fa-right-to-bracket"></i></summary>
+        <ul>
+          <li><a class="config" href="alterar_senha.html">Alterar senha</a></li>
+          <li><a class="config" href="login.html">Sair</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</div>
+
+</body>
+</html>
+

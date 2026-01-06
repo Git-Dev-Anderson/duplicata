@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Cadastro</title>
+    <link rel="stylesheet" href="modelo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- CONTAINER PRINCIPAL -->
+<div class="container">
+    <form class="form-container">
+        <fieldset>
+            <legend>Cadastro de usuários</legend>
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="matricula">Matrícula</label>
+                    <input type="number" id="matricula" name="matricula" required>
+                </div>
+
+                <div class="form-group nome-paciente">
+                    <label for="nome">Nome do colaborador</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="setor">Setor</label>
+                    <select id="setor" name="setor" required>
+                        <option value="" selected disabled>Selecione</option>
+                        <option>Administrativo</option>
+                        <option>CPD</option>
+                        <option>Enfermagem</option>
+                        <option>Faturamento</option>
+                        <option>Fisioterapia</option>
+                        <option>Serviço Social</option>
+                    </select>
+                </div>
+
+                <div class="form-group"> 
+                    <label for="cargo">Cargo/Função</label>      
+                    <select id="cargo" name="cargo" required>
+                        <option value="" selected disabled>Selecione</option>
+                        <option>Assistente Administrativo</option>
+                        <option>Assistente Social</option>
+                        <option>Coordenador(a)</option>
+                        <option>Enfermeiro(a)</option>
+                        <option>Fisioterapeuta</option>
+                        <option>Técnico(a) de Enfermagem</option>
+                        <option>Técnico(a) de Informática</option>
+                    </select>
+                </div>
+
+            </div>
+        </fieldset>
+
+        <button class="btn" type="submit">Enviar</button>
+    </form>
+</div>  
+
+<!-- LOGOUT -->
+<div class="logout">
+  <ul>
+    <li>
+      <details>
+        <summary>
+          <i class="fa-solid fa-right-to-bracket"></i>
+        </summary>
+        <ul>
+          <li><a class="config" href="gestaoDeUsuarios.html">Alterar senha</a></li>
+          <li><a class="config" href="login.html">Sair</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</div>
+
+</body>
+</html>

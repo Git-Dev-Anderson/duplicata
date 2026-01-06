@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta Cadastro</title>
+  <link rel="stylesheet" href="modelo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- MENU -->
+<div class="menu">
+  <img src="Logo.jpg" alt="Hospital Maria Lucinda">
+  <ul>
+    <li><a href="index.html">Página Inicial</a></li>
+    <li><a href="administrativo.html">Administrativo</a></li>
+
+    <li>
+      <details>
+        <summary>Serviço ao usuário</summary>
+        <ul>
+          <li><a href="permuta.html">Permuta</a></li>
+          <li><a href="informe.html">Informe</a></li>
+          <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="assistenteSocial.html">Assistente Social</a></li>
+
+    <li>
+      <details>
+        <summary>Enfermagem</summary>
+        <ul>
+          <li><a href="censo.html">Censo</a></li>
+          <li><a href="remocaoEnf.html">Remoção de Pacientes</a></li>
+          <li><a href="carnaval.html">Carnaval</a></li>
+          <li><a href="obitos.html">Óbitos</a></li>
+          <li><a href="pacientesEmLista.html">Paciente em lista</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Faturamento</summary>
+        <ul>
+          <li><a href="censo.html">Censo</a></li>
+          <li><a href="remocao.html">Remoção de Pacientes</a></li>
+          <li><a href="bid.html">Boletim Diário</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Recursos Humanos</summary>
+        <ul>
+          <li><a href="permuta.html">Permuta</a></li>
+          <li><a href="informe.html">Informe</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="fisioterapia.html">Fisioterapia</a></li>
+    <li><a href="relatorios.html">Relatórios</a></li>
+
+    <li>
+      <details>
+        <summary>Tec. da Informação</summary>
+        <ul>
+          <li><a href="GDE.html">GDE</a></li>
+          <li><a href="gestaoDeUsuarios.html">Gestão de Usuários</a></li>
+          <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="relatorios.html">Rouparia</a></li>
+    <li><a href="relatorios.html">Soserve</a></li>
+  </ul>
+</div>
+
+<!-- FORMULÁRIO DE CENSO -->
+<div class="container">
+  <form class="form-container">
+    <fieldset>
+      <legend>Censo</legend>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="data">Data</label>
+          <input type="date" id="data" name="data" required>
+        </div>
+
+        <div class="form-group">
+          <label for="turno">Turno</label>
+          <select id="turno" name="turno" required>
+            <option value="" selected>Selecione</option>
+            <option>Dia</option>
+            <option>Noite</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="raiox">Raio-x</label>
+          <input type="number" id="raiox" name="raiox">
+        </div>
+
+        <div class="form-group">
+          <label for="sutura">Sutura</label>
+          <input type="number" id="sutura" name="sutura">
+        </div>
+
+        <div class="form-group">
+          <label for="curativoVerde">Curativo - Verde</label>
+          <input type="number" id="curativoVerde" name="curativoVerde">
+        </div>
+
+        <div class="form-group">
+          <label for="curativoALA">Curativo - ALA</label>
+          <input type="number" id="curativoALA" name="curativoALA">
+        </div>
+
+        <div class="form-group">
+          <label for="obito">Óbito</label>
+          <input type="number" id="obito" name="obito">
+        </div>
+
+        <div class="form-group">
+          <label for="gasometria">Gasometria</label>
+          <input type="number" id="gasometria" name="gasometria">
+        </div>
+
+        <div class="form-group">
+          <label for="transferenciasRealizadas">Transferências Realizadas</label>
+          <input type="number" id="transferenciasRealizadas" name="transferenciasRealizadas">
+        </div>
+
+        <div class="form-group">
+          <label for="transferenciasPendentes">Transferências Pendentes</label>
+          <input type="number" id="transferenciasPendentes" name="transferenciasPendentes">
+        </div>
+
+        <div class="form-group">
+          <label for="covidPositivo">Teste de Covid - Positivo</label>
+          <input type="number" id="covidPositivo" name="covidPositivo">
+        </div>
+
+        <div class="form-group">
+          <label for="covidNegativo">Teste de Covid - Negativo</label>
+          <input type="number" id="covidNegativo" name="covidNegativo">
+        </div>
+
+        <div class="form-group">
+          <label for="ecgNovo">ECG - Novo</label>
+          <input type="number" id="ecgNovo" name="ecgNovo">
+        </div>
+
+        <div class="form-group">
+          <label for="ecgSabia">ECG - Sabiá</label>
+          <input type="number" id="ecgSabia" name="ecgSabia">
+        </div>
+
+        <div class="form-group">
+          <label for="ecgPortatil">ECG - Portátil</label>
+          <input type="number" id="ecgPortatil" name="ecgPortatil">
+        </div>
+
+        <div class="form-group">
+          <label for="macasUPA">Macas UPA</label>
+          <input type="number" id="macasUPA" name="macasUPA">
+        </div>
+
+      </div>
+    </fieldset>
+
+    <!-- BOTÕES -->
+    <div class="form-buttons">
+      <button class="btn" type="submit">Salvar</button>
+      <button class="btn" type="button">Consultar</button>
+      <button class="btn" type="button">Editar</button>
+    </div>
+  </form>
+</div>
+
+<!-- LOGOUT -->
+<div class="logout">
+  <ul>
+    <li>
+      <details>
+        <summary><i class="fa-solid fa-right-to-bracket"></i></summary>
+        <ul>
+          <li><a class="config" href="alterar_senha.html">Alterar senha</a></li>
+          <li><a class="config" href="login.html">Sair</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</div>
+
+</body>
+</html>
+

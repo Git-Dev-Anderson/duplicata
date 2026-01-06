@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Cadastro</title>
+    <link rel="stylesheet" href="modelo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <img src="Logo.jpg" alt="Hospital Maria Lucinda">
+    <ul>
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="administrativo.html">Administrativo</a></li>
+
+        <li>
+            <details>
+                <summary>Serviço ao usuário</summary>
+                <ul>
+                    <li><a href="permuta.html">Permuta</a></li>
+                    <li><a href="informe.html">Informe</a></li>
+                    <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="assistenteSocial.html">Assistente Social</a></li>
+
+        <li>
+            <details>
+                <summary>Enfermagem</summary>
+                <ul>
+                    <li><a href="censo.html">Censo</a></li>
+                    <li><a href="remocaoEnf.html">Remoção de Pacientes</a></li>
+                    <li><a href="carnaval.html">Carnaval</a></li>
+                    <li><a href="obitos.html">Óbitos</a></li>
+                    <li><a href="pacientesEmLista.html">Paciente em lista</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>Faturamento</summary>
+                <ul>
+                    <li><a href="censo.html">Censo</a></li>
+                    <li><a href="remocao.html">Remoção de Pacientes</a></li>
+                    <li><a href="bid.html">Boletim Diário</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>Recursos Humanos</summary>
+                <ul>
+                    <li><a href="permuta.html">Permuta</a></li>
+                    <li><a href="informe.html">Informe</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="fisioterapia.html">Fisioterapia</a></li>
+        <li><a href="relatorios.html">Relatórios</a></li>
+
+        <li>
+            <details>
+                <summary>Tec. da Informação</summary>
+                <ul>
+                    <li><a href="GDE.html">GDE</a></li>
+                    <li><a href="gestaoDeUsuarios.html">Gestão de Usuários</a></li>
+                    <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="relatorios.html">Rouparia</a></li>
+        <li><a href="relatorios.html">Soserve</a></li>
+    </ul>
+</div>
+
+<!-- FORMULÁRIO GERENCIADOR DE DOCUMENTOS -->
+<div class="container">
+    <form class="form-container" action="/upload" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Gerenciador de Documentos Eletrônicos</legend>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Código do arquivo</label>
+                    <input type="text" name="codigo_arquivo">
+                </div>
+
+                <div class="form-group">
+                    <label>Data do recebimento</label>
+                    <input type="date" name="data_recebimento">
+                </div>
+
+                <div class="form-group">
+                    <label>Tipo do arquivo</label>
+                    <input type="text" name="tipo_arquivo">
+                </div>
+
+                <div class="form-group">
+                    <label>Emissor</label>
+                    <input type="text" name="emissor">
+                </div>
+
+                <div class="form-group">
+                    <label>Técnico recebedor</label>
+                    <select name="tecnico_recebedor">
+                        <option value="" selected></option>
+                        <option>Técnico 1</option>
+                        <option>Técnico 2</option>
+                        <option>Técnico 3</option>
+                        <option>Técnico 4</option>
+                        <option>Técnico 5</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Observação</label>
+                    <input type="text" name="observacao">
+                </div>
+
+                <div class="form-group">
+                    <label for="arquivo">Escolha um arquivo</label>
+                    <input type="file" id="arquivo" name="arquivo" accept=".jpg,.jpeg,.pdf">
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- BOTÕES -->
+        <div class="form-actions">
+            <button type="submit" class="btn">Salvar / Enviar</button>
+            <button type="button" class="btn">Consultar</button>
+            <button type="button" class="btn">Editar</button>
+        </div>
+
+    </form>
+</div>
+
+<!-- LOGOUT -->
+<div class="logout">
+    <ul>
+        <li>
+            <details>
+                <summary><i class="fa-solid fa-right-to-bracket"></i></summary>
+                <ul>
+                    <li><a class="config" href="alterar_senha.html">Alterar senha</a></li>
+                    <li><a class="config" href="login.html">Sair</a></li>
+                </ul>
+            </details>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>

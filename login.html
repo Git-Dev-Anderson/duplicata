@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="modelo.css">
+    <title>Login - UPA Paulista</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        #container-login {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="container-login">
+        <form id="login">
+            <img src="Logo.jpg" alt="Logo UPA Paulista">
+            <h2 class="titulo-login">UPA - Paulista</h2>
+
+            <div class="form-group">
+                <input type="text" id="usuario" name="usuario" placeholder="Usuário" required>
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="senha" name="senha" placeholder="Senha" required>
+                <a href="#" id="esqueci-senha">Esqueci minha senha</a>
+            </div>
+
+            <button type="submit" class="btn" id="btn-login">Entrar</button>
+            <a href="cadastreSe.html" class="btn" id="btn-cadastro">Cadastre-se</a>
+        </form>
+    </div>
+</body>
+</html>
+

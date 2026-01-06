@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Cadastro</title>
+    <link rel="stylesheet" href="modelo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <img src="Logo.jpg" alt="Hospital Maria Lucinda">
+    <ul>
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="administrativo.html">Administrativo</a></li>
+
+        <li>
+            <details>
+                <summary>Serviço ao usuário</summary>
+                <ul class="submenu">
+                    <li><a href="permuta.html">Permuta</a></li>
+                    <li><a href="informe.html">Informe</a></li>
+                    <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="assistenteSocial.html">Assistente Social</a></li>
+
+        <li>
+            <details>
+                <summary>Enfermagem</summary>
+                <ul class="submenu">
+                    <li><a href="censo.html">Censo</a></li>
+                    <li><a href="remocaoEnf.html">Remoção de Pacientes</a></li>
+                    <li><a href="carnaval.html">Carnaval</a></li>
+                    <li><a href="obitos.html">Óbitos</a></li>
+                    <li><a href="pacientesEmLista.html">Paciente em lista</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>Faturamento</summary>
+                <ul class="submenu">
+                    <li><a href="censo.html">Censo</a></li>
+                    <li><a href="remocao.html">Remoção de Pacientes</a></li>
+                    <li><a href="bid.html">Boletim Diário</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>Recursos Humanos</summary>
+                <ul class="submenu">
+                    <li><a href="permuta.html">Permuta</a></li>
+                    <li><a href="informe.html">Informe</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="fisioterapia.html">Fisioterapia</a></li>
+        <li><a href="relatorios.html">Relatórios</a></li>
+
+        <li>
+            <details>
+                <summary>Tec. da Informação</summary>
+                <ul class="submenu">
+                    <li><a href="GDE.html">GDE</a></li>
+                    <li><a href="gestaoDeUsuarios.html">Gestão de Usuários</a></li>
+                    <li><a href="helpdesk _Requisicao.html">Helpdesk</a></li>
+                </ul>
+            </details>
+        </li>
+
+        <li><a href="relatorios.html">Rouparia</a></li>
+        <li><a href="relatorios.html">Soservi</a></li>
+    </ul>
+</div>
+
+<!-- FORMULÁRIO REMOÇÃO DE PACIENTES -->
+<div class="container">
+    <form class="form-container">
+        <fieldset>
+            <legend>Remoção de Pacientes</legend>
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Setor:</label>
+                    <select>
+                        <option value="" selected>Selecione o setor</option>
+                        <option>Vermelha</option>
+                        <option>Amarela</option>
+                        <option>Verde</option>
+                        <option>Pediatria</option>
+                    </select>
+                </div>
+
+                <div class="form-group nome-paciente">
+                    <label>Nome do paciente:</label>
+                    <input type="text">
+                </div> 
+
+                <div class="form-group">
+                    <label>Data da transferência:</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Hora da transferência (saída):</label>
+                    <input type="time">
+                </div>
+
+                <div class="form-group">
+                    <label>Hora da transf. (chegada):</label>
+                    <input type="time">
+                </div>
+
+                <div class="form-group">
+                    <label>NOT:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Dose de vacinas:</label>
+                    <input type="text">
+                </div>
+                
+                <div class="form-group">
+                    <label>Tipo de teste:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Data do teste:</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Resultado:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Hipótese diagnóstica:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Data da admissão:</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-group">
+                    <label>Destino:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Especialidade da transf.:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Motivo do atraso:</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Senha da central de leitos:</label>
+                    <input type="number">
+                </div>   
+                
+                <div class="form-group">
+                    <label>Enfermeiro:</label>
+                    <select>
+                        <option value="" selected></option>
+                        <option>João</option>
+                        <option>Maria</option>
+                        <option>Pedro</option>
+                        <option>Marta</option>
+                    </select>
+                </div>
+
+                <div class="form-group nome-paciente">
+                    <label>Observação:</label>
+                    <input type="text">
+                </div>
+
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button class="btn" type="submit">Salvar</button>
+        </div>
+
+    </form>
+</div>  
+
+<!-- LOGOUT -->
+<div class="logout">
+    <ul>
+        <li>
+            <details>
+                <summary><i class="fa-solid fa-right-to-bracket"></i></summary>
+                <ul>
+                    <li><a class="config" href="alterar_senha.html">Alterar senha</a></li>
+                    <li><a class="config" href="login.html">Sair</a></li>
+                </ul>
+            </details>
+        </li>
+    </ul>
+</div>  
+
+</body>
+</html>
+
